@@ -32,7 +32,6 @@ Angular und Fullstack Development.
 - 🔐 Interesse an DevSecOps & Cybersecurity
 - 🐧 Linux & Raspberry Pi Enthusiast
 - 🛠️ Learning by building & breaking
-- 🖨️ 3D-Druck, Hardware & DIY-Projekte
 
 <br clear="both" />
 
