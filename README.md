@@ -114,7 +114,6 @@ Angular und Fullstack Development.
 ![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-FF4081?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-111827?style=for-the-badge&logo=espressif&logoColor=white)
-![3D Printing](https://img.shields.io/badge/3D_Printing-FF4081?style=for-the-badge&logo=bambulab&logoColor=white)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=hackthebox&logoColor=white)
 
 ---
